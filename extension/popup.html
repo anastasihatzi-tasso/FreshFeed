@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FreshFeed</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="popup">
+
+  <header class="header">
+    <img src="icons/icon-48.png" alt="" class="logo">
+    <div class="brand">
+      <div class="name">FreshFeed</div>
+      <div class="ver" id="ver">v0.0.0</div>
+    </div>
+  </header>
+
+  <div class="status" id="status">
+    <span class="dot" aria-hidden="true"></span>
+    <span id="statusText">Standard YouTube</span>
+  </div>
+
+  <div class="row">
+    <div class="row-text">
+      <div class="row-title">Fresh Mode</div>
+      <div class="row-desc">Replace your YouTube home with a feed from your chosen topics</div>
+    </div>
+    <div class="switch" id="mainSwitch" role="switch" aria-checked="false" tabindex="0"></div>
+  </div>
+
+  <button class="primary" id="openYT" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    Open YouTube
+  </button>
+
+  <button class="secondary" id="editTopics" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+    Edit my topics
+  </button>
+
+  <div class="hint" id="hint">
+    <span class="hint-dot"></span>
+    Reload any open YouTube tab to see Fresh Mode in action.
+  </div>
+
+  <footer>
+    <a href="https://freshfeed.app" target="_blank" rel="noopener">freshfeed.app</a>
+    <a href="https://freshfeed.app/privacy.html" target="_blank" rel="noopener">Privacy</a>
+  </footer>
+
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
